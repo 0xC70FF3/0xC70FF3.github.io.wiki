@@ -1,4 +1,4 @@
-#TODO à relire, corriger, préciser et réorganiser.
+**TODO à relire, corriger, préciser et réorganiser.**
 
 ## Introduction
 Un paquet DEBIAN installe tous les fichiers nécéssaires à divers endroits du système.
