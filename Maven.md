@@ -95,7 +95,7 @@ Maven définit par défaut un certain nombre de phases utilisées dans un build.
 ```
 mvn clean
 ```
-Compiler et packager son application
+#### Compiler et packager son application
 ```
 mvn package
 ```
