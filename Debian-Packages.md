@@ -323,6 +323,7 @@ svn up
 dch -i   
 ```
 Ne pas oublier d'incrémenter le numéro de paquet systématiquement lorsqu'on construit un nouveau DEBIAN, même si le numéro de version du logiciel n'a pas changé (ex : 1.11-tag1 => 1.11-tag2).
+
 5.construire le paquet
 ```
 #Un script permet d'automatiser la tache
