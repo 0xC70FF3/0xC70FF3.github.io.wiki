@@ -1,5 +1,3 @@
-# Nexus
-
 Nexus, est une application de proxy/cache maven.
 
 ## Installation
