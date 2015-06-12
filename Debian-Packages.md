@@ -309,7 +309,8 @@ Pour livrer désormais, il suffit de :
 
 1. se connecter sur la machine de build
 2. récupérer le répertoire delivery depuis SVN ou mettre a jour les sources
-3. Première livraison d'un soft ```
+3. Première livraison d'un soft 
+```
 svn co http://{MON SERVEUR SVN}/my_app/trunk/delivery my_app
 cd my_app
 # OU
@@ -317,6 +318,7 @@ cd my_app
 cd my_app
 svn up
 ```
+
 4. mettre à jour le changelog (il est possible de copier les lignes du fichier CHANGELOG qui reflete normalement les modifs)
 ```
 dch -i   
