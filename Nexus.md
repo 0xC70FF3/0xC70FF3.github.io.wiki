@@ -81,4 +81,5 @@ Dans le menu Security on peut modifier le mot de passe par défaut de l'administ
 Changer le mot de passe du compte deployment. Il vous faut aller dans Security -> Users, sélectionner le compte deployment, et faire clic-droit -> "Set password". Mettre le mot de passe souhaité.
 
 Pour le reste de la configuration, se référer à 
+
 http://www.sonatype.com/books/nexus-book/reference/
